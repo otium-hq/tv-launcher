@@ -7,7 +7,7 @@
 
 ## 📖 About
 
-The home screen for the Pi 5 running LineageOS TV on the living room LG C5. Apps reach the tower by domain name. See the [system](../otium/readme.md).
+The home screen for the Pi 5 running LineageOS TV on the living room LG C5. Apps reach the home server by domain name. See the [system](../otium/readme.md).
 
 ## Diagrams
 
@@ -17,9 +17,9 @@ rectangle pi5_tv #line.dashed {
     collections apps
 }
 node lg_c5
-rectangle tower
+rectangle home_server
 
 tv_launcher -r- apps
 pi5_tv -d- lg_c5: hdmi
-apps -r- tower: https
+apps -r- home_server: https
 ```
